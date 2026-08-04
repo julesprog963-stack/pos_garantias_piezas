@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_pos_warranty_tree" model="ir.ui.view">
+        <field name="name">pos.warranty.tree</field>
+        <field name="model">pos.warranty</field>
+        <field name="arch" type="xml">
+            <tree decoration-success="coverage_status == 'active'" decoration-danger="coverage_status in ('expired', 'cancelled')" decoration-muted="coverage_status == 'exhausted'">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="product_id"/>
+                <field name="pos_order_id"/>
+                <field name="sale_date"/>
+                <field name="expiration_date"/>
+                <field name="quantity"/>
+                <field name="remaining_quantity"/>
+                <field name="coverage_status"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_pos_warranty_form" model="ir.ui.view">
+        <field name="name">pos.warranty.form</field>
+        <field name="model">pos.warranty</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_register_claim" type="object" string="Registrar reclamación" class="oe_highlight" invisible="coverage_status != 'active'"/>
+                    <button name="action_cancel_warranty" type="object" string="Cancelar" confirm="¿Desea cancelar esta garantía?" invisible="state == 'cancelled'"/>
+                    <field name="coverage_status" widget="statusbar" statusbar_visible="active,expired,exhausted,replaced,cancelled"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="partner_id"/>
+                            <field name="product_id"/>
+                            <field name="quantity"/>
+                            <field name="remaining_quantity"/>
+                        </group>
+                        <group>
+                            <field name="pos_order_id"/>
+                            <field name="pos_order_line_id"/>
+                            <field name="sale_date"/>
+                            <field name="expiration_date"/>
+                            <field name="warranty_duration_days"/>
+                        </group>
+                    </group>
+                    <group string="Importe original">
+                        <field name="currency_id" invisible="1"/>
+                        <field name="sale_unit_price" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                        <field name="sale_amount" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                        <field name="quantity_claimed"/>
+                        <field name="claim_count"/>
+                    </group>
+                    <notebook>
+                        <page string="Reclamaciones">
+                            <field name="claim_ids" readonly="1">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="claim_date"/>
+                                    <field name="quantity"/>
+                                    <field name="resolution"/>
+                                    <field name="state"/>
+                                    <field name="replacement_pos_order_id" optional="hide"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Notas">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                    <field name="active" invisible="1"/>
+                    <field name="state" invisible="1"/>
+                    <field name="source_line_uuid" invisible="1"/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_pos_warranty_search" model="ir.ui.view">
+        <field name="name">pos.warranty.search</field>
+        <field name="model">pos.warranty</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="product_id"/>
+                <field name="pos_order_id"/>
+                <field name="expiration_date"/>
+                <filter name="active" string="Activas" domain="[('state', '=', 'active')]"/>
+                <filter name="cancelled" string="Canceladas" domain="[('state', '=', 'cancelled')]"/>
+                <filter name="replaced" string="Reemplazadas" domain="[('state', '=', 'replaced')]"/>
+                <filter name="expired" string="Vencidas" domain="[('expiration_date', '&lt;', context_today())]"/>
+                <group expand="0" string="Agrupar por">
+                    <filter name="group_product" string="Pieza" context="{'group_by': 'product_id'}"/>
+                    <filter name="group_partner" string="Cliente" context="{'group_by': 'partner_id'}"/>
+                    <filter name="group_state" string="Estado" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_pos_warranty" model="ir.actions.act_window">
+        <field name="name">Garantías de piezas</field>
+        <field name="res_model">pos.warranty</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="view_pos_warranty_search"/>
+        <field name="context">{'search_default_active': 1}</field>
+    </record>
+</odoo>

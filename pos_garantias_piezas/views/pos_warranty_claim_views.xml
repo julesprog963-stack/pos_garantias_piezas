@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_pos_warranty_claim_tree" model="ir.ui.view">
+        <field name="name">pos.warranty.claim.tree</field>
+        <field name="model">pos.warranty.claim</field>
+        <field name="arch" type="xml">
+            <tree decoration-success="state in ('replaced', 'closed')" decoration-danger="state == 'rejected'">
+                <field name="name"/>
+                <field name="warranty_id"/>
+                <field name="partner_id"/>
+                <field name="product_id"/>
+                <field name="claim_date"/>
+                <field name="quantity"/>
+                <field name="resolution"/>
+                <field name="state"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_pos_warranty_claim_form" model="ir.ui.view">
+        <field name="name">pos.warranty.claim.form</field>
+        <field name="model">pos.warranty.claim</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_approve" type="object" string="Aprobar" class="oe_highlight" invisible="state != 'received'"/>
+                    <button name="action_reject" type="object" string="Rechazar" invisible="state not in ('received', 'approved')"/>
+                    <button name="action_mark_replaced" type="object" string="Marcar reemplazada" class="oe_highlight" invisible="state != 'approved' or resolution != 'replacement'"/>
+                    <button name="action_close" type="object" string="Cerrar" invisible="state in ('received', 'closed')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="received,approved,replaced,closed"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="warranty_id"/>
+                            <field name="partner_id"/>
+                            <field name="product_id"/>
+                            <field name="quantity"/>
+                            <field name="claim_date"/>
+                        </group>
+                        <group>
+                            <field name="pos_order_id"/>
+                            <field name="resolution"/>
+                            <field name="replacement_product_id" invisible="resolution != 'replacement'"/>
+                            <field name="replacement_pos_order_id" invisible="resolution != 'replacement'"/>
+                            <field name="replacement_date" invisible="not replacement_date"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Diagnóstico">
+                            <group>
+                                <field name="issue_description"/>
+                                <field name="diagnosis"/>
+                            </group>
+                        </page>
+                        <page string="Resolución">
+                            <field name="resolution_note"/>
+                        </page>
+                    </notebook>
+                    <field name="company_id" invisible="1"/>
+                    <field name="currency_id" invisible="1"/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_pos_warranty_claim_search" model="ir.ui.view">
+        <field name="name">pos.warranty.claim.search</field>
+        <field name="model">pos.warranty.claim</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="warranty_id"/>
+                <field name="partner_id"/>
+                <field name="product_id"/>
+                <field name="pos_order_id"/>
+                <filter name="received" string="Recibidas" domain="[('state', '=', 'received')]"/>
+                <filter name="approved" string="Aprobadas" domain="[('state', '=', 'approved')]"/>
+                <filter name="replaced" string="Reemplazadas" domain="[('state', '=', 'replaced')]"/>
+                <filter name="rejected" string="Rechazadas" domain="[('state', '=', 'rejected')]"/>
+                <group expand="0" string="Agrupar por">
+                    <filter name="group_state" string="Estado" context="{'group_by': 'state'}"/>
+                    <filter name="group_resolution" string="Resolución" context="{'group_by': 'resolution'}"/>
+                    <filter name="group_product" string="Pieza" context="{'group_by': 'product_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_pos_warranty_claim" model="ir.actions.act_window">
+        <field name="name">Reclamaciones de garantía</field>
+        <field name="res_model">pos.warranty.claim</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="view_pos_warranty_claim_search"/>
+        <field name="context">{}</field>
+    </record>
+</odoo>

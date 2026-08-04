@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="pos_garantias_piezas.WarrantyButton">
+        <button class="control-button btn btn-light rounded-0 fw-bolder" t-on-click="click">
+            <i class="fa fa-shield me-1"/>
+            <span>Garantías</span>
+        </button>
+    </t>
+
+    <t t-name="pos_garantias_piezas.WarrantySearchPopup">
+        <div class="popup" style="width: 980px; max-width: 96vw;">
+            <div class="modal-header">
+                <h4 class="modal-title"><t t-esc="props.title"/></h4>
+            </div>
+            <main class="modal-body text-start">
+                <div class="input-group input-group-lg mb-3">
+                    <input class="form-control" type="text" t-model="state.term"
+                           placeholder="Buscar por folio, ticket, cliente o pieza"
+                           t-on-keyup="onKeyup"/>
+                    <button class="btn btn-primary" t-on-click="search" t-att-disabled="state.loading">
+                        <i class="fa fa-search me-1"/>Buscar
+                    </button>
+                </div>
+                <div t-if="state.loading" class="text-center text-muted py-4">Buscando garantías...</div>
+                <div t-elif="state.error" class="alert alert-danger" t-esc="state.error"/>
+                <div t-elif="state.searched &amp;&amp; !state.records.length" class="text-center text-muted py-4">
+                    No se encontraron garantías.
+                </div>
+                <div t-else="" class="overflow-auto" style="max-height: 62vh;">
+                    <div t-foreach="state.records" t-as="warranty" t-key="warranty.id"
+                         class="border rounded p-3 mb-3">
+                        <div class="d-flex justify-content-between align-items-start gap-3">
+                            <div>
+                                <strong><t t-esc="warranty.name"/></strong>
+                                <div class="text-muted">
+                                    <t t-esc="warranty.product_name"/> · <t t-esc="warranty.partner_name"/>
+                                </div>
+                            </div>
+                            <span class="badge bg-success" t-if="warranty.coverage_status === 'active'">
+                                <t t-esc="this.coverageLabel(warranty.coverage_status)"/>
+                            </span>
+                            <span class="badge bg-secondary" t-else="">
+                                <t t-esc="this.coverageLabel(warranty.coverage_status)"/>
+                            </span>
+                        </div>
+                        <div class="row g-2 mt-2 small">
+                            <div class="col-md-3"><span class="text-muted d-block">Ticket original</span><strong t-esc="warranty.ticket"/></div>
+                            <div class="col-md-3"><span class="text-muted d-block">Venta</span><strong t-esc="warranty.sale_date"/></div>
+                            <div class="col-md-3"><span class="text-muted d-block">Vence</span><strong t-esc="warranty.expiration_date"/></div>
+                            <div class="col-md-3"><span class="text-muted d-block">Disponible</span><strong><t t-esc="warranty.remaining_quantity"/> pieza(s)</strong></div>
+                        </div>
+                        <div t-if="this.activeClaim(warranty)" class="alert alert-warning mt-3 mb-2 py-2">
+                            <strong>Reclamación <t t-esc="this.activeClaim(warranty).name"/></strong>
+                            · <t t-esc="this.stateLabel(this.activeClaim(warranty).state)"/>
+                            <div class="small" t-esc="this.activeClaim(warranty).issue_description"/>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <button t-if="!this.activeClaim(warranty) &amp;&amp; warranty.coverage_status === 'active'"
+                                    class="btn btn-sm btn-primary"
+                                    t-on-click="() => this.select(warranty, 'claim')">
+                                Registrar reclamación
+                            </button>
+                            <button t-if="this.activeClaim(warranty)?.state === 'received'"
+                                    class="btn btn-sm btn-success"
+                                    t-on-click="() => this.select(warranty, 'approve', this.activeClaim(warranty))">
+                                Aprobar
+                            </button>
+                            <button t-if="this.activeClaim(warranty)?.state === 'received'"
+                                    class="btn btn-sm btn-outline-danger"
+                                    t-on-click="() => this.select(warranty, 'reject', this.activeClaim(warranty))">
+                                Rechazar
+                            </button>
+                            <button t-if="this.activeClaim(warranty)?.state === 'approved' &amp;&amp; this.activeClaim(warranty).resolution === 'replacement'"
+                                    class="btn btn-sm btn-success"
+                                    t-on-click="() => this.select(warranty, 'replacement', this.activeClaim(warranty))">
+                                Preparar reemplazo
+                            </button>
+                        </div>
+                        <div t-if="warranty.claims.length" class="mt-3 small border-top pt-2">
+                            <strong>Historial</strong>
+                            <div t-foreach="warranty.claims" t-as="claim" t-key="claim.id" class="d-flex justify-content-between py-1">
+                                <span><t t-esc="claim.name"/> · <t t-esc="claim.issue_description"/></span>
+                                <span class="text-muted"><t t-esc="this.stateLabel(claim.state)"/></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <footer class="footer modal-footer">
+                <button class="button cancel btn btn-lg btn-secondary" t-on-click="cancel">
+                    <t t-esc="props.cancelText"/>
+                </button>
+            </footer>
+        </div>
+    </t>
+
+    <t t-name="pos_garantias_piezas.WarrantyClaimPopup">
+        <div class="popup" style="width: 720px; max-width: 94vw;">
+            <div class="modal-header"><h4 class="modal-title"><t t-esc="props.title"/></h4></div>
+            <main class="modal-body text-start">
+                <div class="alert alert-info py-2">
+                    <strong t-esc="props.warranty.name"/> · <t t-esc="props.warranty.product_name"/>
+                </div>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <label class="form-label">Cantidad</label>
+                        <input class="form-control form-control-lg" type="number" min="0.01" step="0.01" t-model="state.quantity"/>
+                    </div>
+                    <div class="col-md-8">
+                        <label class="form-label">Resolución</label>
+                        <select class="form-select form-select-lg" t-model="state.resolution">
+                            <option value="replacement">Reemplazo</option>
+                            <option value="repair">Reparación / servicio</option>
+                            <option value="credit">Nota de crédito / devolución</option>
+                        </select>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label">Falla reportada</label>
+                        <textarea class="form-control" rows="3" t-model="state.issueDescription" placeholder="Ejemplo: La batería no retiene carga"/>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label">Diagnóstico</label>
+                        <textarea class="form-control" rows="3" t-model="state.diagnosis" placeholder="Resultado de la revisión"/>
+                    </div>
+                </div>
+            </main>
+            <footer class="footer modal-footer">
+                <button class="button confirm btn btn-lg btn-primary" t-on-click="confirm"><t t-esc="props.confirmText"/></button>
+                <button class="button cancel btn btn-lg btn-secondary" t-on-click="cancel"><t t-esc="props.cancelText"/></button>
+            </footer>
+        </div>
+    </t>
+
+    <t t-name="pos_garantias_piezas.WarrantyProductPopup">
+        <div class="popup" style="width: 760px; max-width: 94vw;">
+            <div class="modal-header"><h4 class="modal-title"><t t-esc="props.title"/></h4></div>
+            <main class="modal-body text-start">
+                <div class="input-group input-group-lg mb-3">
+                    <input class="form-control" type="text" t-model="state.search"
+                           placeholder="Buscar pieza sustituta por nombre, código o código de barras"
+                           t-on-input="scheduleSearch" t-on-keyup="onKeyup"/>
+                    <button class="btn btn-primary" t-on-click="search" t-att-disabled="state.loading">
+                        <i class="fa fa-search me-1"/>Buscar
+                    </button>
+                </div>
+                <div t-if="state.loading" class="text-center text-muted py-3">Buscando en el catálogo...</div>
+                <div class="overflow-auto" style="max-height: 58vh;">
+                    <div t-if="!this.filteredProducts.length" class="text-center text-muted py-4">No hay piezas coincidentes.</div>
+                    <button t-foreach="this.filteredProducts" t-as="product" t-key="product.id"
+                            class="btn btn-light border w-100 text-start mb-2 p-3"
+                            t-on-click="() => this.select(product)">
+                        <strong t-esc="product.display_name"/>
+                        <span t-if="product.default_code" class="text-muted ms-2" t-esc="product.default_code"/>
+                    </button>
+                </div>
+            </main>
+            <footer class="footer modal-footer">
+                <button class="button cancel btn btn-lg btn-secondary" t-on-click="cancel"><t t-esc="props.cancelText"/></button>
+            </footer>
+        </div>
+    </t>
+</templates>

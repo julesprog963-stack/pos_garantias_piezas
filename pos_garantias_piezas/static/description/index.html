@@ -1,0 +1,74 @@
+<div class="oe_styling_v8">
+    <section class="container">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h1>POS Part Warranties</h1>
+                <p class="lead">
+                    Register, validate and replace product warranties directly
+                    from Odoo Point of Sale.
+                </p>
+                <p>
+                    This free Odoo 17 module connects POS sales with a traceable
+                    warranty record and a controlled claim workflow. Approved
+                    replacements are delivered through a zero-price POS order,
+                    while the replacement product starts its own warranty period.
+                </p>
+            </div>
+            <div class="col-md-4 text-center">
+                <img src="icon.png" alt="POS Part Warranties icon" class="img-fluid" style="max-width: 220px;"/>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mt-4">
+        <h2>What it does</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <h3>Automatic coverage</h3>
+                <p>Creates one warranty per eligible positive POS order line and keeps the original ticket, customer, dates and quantity.</p>
+            </div>
+            <div class="col-md-4">
+                <h3>POS claim flow</h3>
+                <p>Search active warranties, register a reported failure, approve or reject the claim and preserve the audit trail.</p>
+            </div>
+            <div class="col-md-4">
+                <h3>Controlled replacement</h3>
+                <p>Uses a zero-price replacement order, archives the old coverage and creates a new warranty for the replacement piece.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mt-4">
+        <h2>Workflow</h2>
+        <ol>
+            <li>Enable warranty coverage and set the number of days on a sellable POS product.</li>
+            <li>Validate the original POS sale.</li>
+            <li>Find the active warranty from the POS warranty button.</li>
+            <li>Register and approve the claim after reviewing the diagnosis.</li>
+            <li>Create an empty POS order, add the replacement product at zero price and validate it.</li>
+            <li>Review the new warranty and the standard POS stock picking.</li>
+        </ol>
+    </section>
+
+    <section class="container mt-4">
+        <h2>Retention and inventory boundaries</h2>
+        <ul>
+            <li>Claim records are retained for one year after their retention date.</li>
+            <li>Expired warranties without claims are eligible for cleanup one month after expiration.</li>
+            <li>The replacement product follows the standard POS inventory flow.</li>
+            <li>The defective product is not automatically sent to quarantine, return or scrap.</li>
+        </ul>
+    </section>
+
+    <section class="container mt-4">
+        <h2>Product view</h2>
+        <img src="main_screenshot.png" alt="Odoo warranty list showing active replacement coverage" class="img-fluid"/>
+    </section>
+
+    <section class="container mt-4">
+        <h2>Compatibility and support</h2>
+        <p><strong>Odoo 17 only.</strong> Intended for Odoo.sh and on-premise deployments. This module is not compatible with Odoo Online because it contains Python and JavaScript code.</p>
+        <p>Support is provided through the repository issue tracker.</p>
+        <p class="text-center mt-4"><img src="jda-solutions-logo.png" alt="JDA SOLUTIONS" style="max-width: 150px;"/></p>
+    </section>
+</div>

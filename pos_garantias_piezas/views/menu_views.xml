@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- El menú padre solo agrupa las dos opciones; no abre una acción propia. -->
+    <record id="menu_pos_warranty" model="ir.ui.menu">
+        <field name="name">Garantías de piezas</field>
+        <field name="parent_id" ref="point_of_sale.menu_point_root"/>
+        <field name="sequence">36</field>
+        <field name="action" eval="False"/>
+        <field name="groups_id" eval="[(4, ref('point_of_sale.group_pos_user'))]"/>
+    </record>
+    <menuitem
+        id="menu_pos_warranty_record"
+        name="Garantías"
+        parent="menu_pos_warranty"
+        action="action_pos_warranty"
+        sequence="5"
+        groups="point_of_sale.group_pos_user"/>
+    <menuitem
+        id="menu_pos_warranty_claim"
+        name="Reclamaciones"
+        parent="menu_pos_warranty"
+        action="action_pos_warranty_claim"
+        sequence="10"
+        groups="point_of_sale.group_pos_user"/>
+</odoo>
