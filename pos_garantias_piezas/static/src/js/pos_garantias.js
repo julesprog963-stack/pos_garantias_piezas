@@ -7,6 +7,7 @@ import { patch } from "@web/core/utils/patch";
 import { Component, useState } from "@odoo/owl";
 import { ControlButtons } from "@point_of_sale/app/screens/product_screen/control_buttons/control_buttons";
 import { PosOrder } from "@point_of_sale/app/models/pos_order";
+import { PosOrderline } from "@point_of_sale/app/models/pos_order_line";
 import { makeAwaitable } from "@point_of_sale/app/store/make_awaitable_dialog";
 
 function showWarrantyError(component, body) {
@@ -255,6 +256,13 @@ class ConfirmationPopup extends Component {
     }
 }
 
+patch(PosOrderline.prototype, {
+    setup(vals) {
+        super.setup(...arguments);
+        this.warranty_replacement = Boolean(vals?.warranty_replacement);
+    },
+});
+
 patch(ControlButtons.prototype, {
     async clickWarranty() {
         let result;
@@ -378,6 +386,7 @@ patch(ControlButtons.prototype, {
                     product_id: replacementProduct,
                     price_unit: 0,
                     qty: quantity,
+                    warranty_replacement: true,
                 },
                 {},
                 false
