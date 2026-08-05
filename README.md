@@ -1,6 +1,6 @@
-# POS Part Warranties for Odoo 17
+# POS Part Warranties for Odoo 19
 
-Free Point of Sale warranty and claim management for Odoo 17.
+Free Point of Sale warranty and claim management for Odoo 19.
 
 The addon is located in [`pos_garantias_piezas/`](./pos_garantias_piezas/).
 Read its [installation and usage guide](./pos_garantias_piezas/README.md) for
@@ -8,7 +8,7 @@ the complete workflow, retention policy and inventory boundaries.
 
 ## Compatibility
 
-- Odoo 17 only.
+- Odoo 19 only.
 - Odoo.sh and on-premise deployments.
 - Not Odoo Online compatible because the addon contains Python and JavaScript.
 

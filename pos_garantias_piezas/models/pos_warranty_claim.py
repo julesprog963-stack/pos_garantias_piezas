@@ -109,13 +109,10 @@ class PosWarrantyClaim(models.Model):
     replacement_date = fields.Date(string="Fecha de reemplazo", readonly=True)
     resolution_note = fields.Text(string="Notas de resolución", tracking=True)
 
-    _sql_constraints = [
-        (
-            "positive_claim_quantity",
-            "CHECK(quantity > 0)",
-            "La cantidad reclamada debe ser mayor que cero.",
-        ),
-    ]
+    _positive_claim_quantity = models.Constraint(
+        "CHECK(quantity > 0)",
+        "La cantidad reclamada debe ser mayor que cero.",
+    )
 
     @api.onchange("warranty_id")
     def _onchange_warranty_id(self):

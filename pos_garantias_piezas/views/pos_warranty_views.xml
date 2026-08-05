@@ -4,7 +4,7 @@
         <field name="name">pos.warranty.tree</field>
         <field name="model">pos.warranty</field>
         <field name="arch" type="xml">
-            <tree decoration-success="coverage_status == 'active'" decoration-danger="coverage_status in ('expired', 'cancelled')" decoration-muted="coverage_status == 'exhausted'">
+            <list decoration-success="coverage_status == 'active'" decoration-danger="coverage_status in ('expired', 'cancelled')" decoration-muted="coverage_status == 'exhausted'">
                 <field name="name"/>
                 <field name="partner_id"/>
                 <field name="product_id"/>
@@ -14,7 +14,7 @@
                 <field name="quantity"/>
                 <field name="remaining_quantity"/>
                 <field name="coverage_status"/>
-            </tree>
+            </list>
         </field>
     </record>
 
@@ -57,14 +57,14 @@
                     <notebook>
                         <page string="Reclamaciones">
                             <field name="claim_ids" readonly="1">
-                                <tree>
+                                <list>
                                     <field name="name"/>
                                     <field name="claim_date"/>
                                     <field name="quantity"/>
                                     <field name="resolution"/>
                                     <field name="state"/>
                                     <field name="replacement_pos_order_id" optional="hide"/>
-                                </tree>
+                                </list>
                             </field>
                         </page>
                         <page string="Notas">
@@ -94,10 +94,10 @@
                 <filter name="cancelled" string="Canceladas" domain="[('state', '=', 'cancelled')]"/>
                 <filter name="replaced" string="Reemplazadas" domain="[('state', '=', 'replaced')]"/>
                 <filter name="expired" string="Vencidas" domain="[('expiration_date', '&lt;', context_today())]"/>
-                <group expand="0" string="Agrupar por">
-                    <filter name="group_product" string="Pieza" context="{'group_by': 'product_id'}"/>
-                    <filter name="group_partner" string="Cliente" context="{'group_by': 'partner_id'}"/>
-                    <filter name="group_state" string="Estado" context="{'group_by': 'state'}"/>
+                <group>
+                    <filter name="group_product" string="Pieza" domain="[]" context="{'group_by': 'product_id'}"/>
+                    <filter name="group_partner" string="Cliente" domain="[]" context="{'group_by': 'partner_id'}"/>
+                    <filter name="group_state" string="Estado" domain="[]" context="{'group_by': 'state'}"/>
                 </group>
             </search>
         </field>
@@ -106,7 +106,7 @@
     <record id="action_pos_warranty" model="ir.actions.act_window">
         <field name="name">Garantías de piezas</field>
         <field name="res_model">pos.warranty</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
         <field name="search_view_id" ref="view_pos_warranty_search"/>
         <field name="context">{'search_default_active': 1}</field>
     </record>

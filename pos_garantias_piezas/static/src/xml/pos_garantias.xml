@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates id="template" xml:space="preserve">
-    <t t-name="pos_garantias_piezas.WarrantyButton">
-        <button class="control-button btn btn-light rounded-0 fw-bolder" t-on-click="click">
-            <i class="fa fa-shield me-1"/>
-            <span>Garantías</span>
-        </button>
+    <t t-inherit="point_of_sale.ControlButtons" t-inherit-mode="extension">
+        <xpath expr="//SelectPartnerButton" position="after">
+            <button class="control-button btn btn-light rounded-0 fw-bolder" t-on-click="() => this.clickWarranty()">
+                <i class="fa fa-shield me-1"/>
+                <span>Garantías</span>
+            </button>
+        </xpath>
     </t>
 
     <t t-name="pos_garantias_piezas.WarrantySearchPopup">
-        <div class="popup" style="width: 980px; max-width: 96vw;">
-            <div class="modal-header">
-                <h4 class="modal-title"><t t-esc="props.title"/></h4>
-            </div>
+        <Dialog title="props.title" size="'xl'">
             <main class="modal-body text-start">
                 <div class="input-group input-group-lg mb-3">
                     <input class="form-control" type="text" t-model="state.term"
@@ -86,17 +85,16 @@
                     </div>
                 </div>
             </main>
-            <footer class="footer modal-footer">
-                <button class="button cancel btn btn-lg btn-secondary" t-on-click="cancel">
+            <t t-set-slot="footer">
+                <button class="btn btn-secondary btn-lg" t-on-click="cancel">
                     <t t-esc="props.cancelText"/>
                 </button>
-            </footer>
-        </div>
+            </t>
+        </Dialog>
     </t>
 
     <t t-name="pos_garantias_piezas.WarrantyClaimPopup">
-        <div class="popup" style="width: 720px; max-width: 94vw;">
-            <div class="modal-header"><h4 class="modal-title"><t t-esc="props.title"/></h4></div>
+        <Dialog title="props.title" size="'lg'">
             <main class="modal-body text-start">
                 <div class="alert alert-info py-2">
                     <strong t-esc="props.warranty.name"/> · <t t-esc="props.warranty.product_name"/>
@@ -124,16 +122,15 @@
                     </div>
                 </div>
             </main>
-            <footer class="footer modal-footer">
-                <button class="button confirm btn btn-lg btn-primary" t-on-click="confirm"><t t-esc="props.confirmText"/></button>
-                <button class="button cancel btn btn-lg btn-secondary" t-on-click="cancel"><t t-esc="props.cancelText"/></button>
-            </footer>
-        </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-primary btn-lg" t-on-click="confirm"><t t-esc="props.confirmText"/></button>
+                <button class="btn btn-secondary btn-lg" t-on-click="cancel"><t t-esc="props.cancelText"/></button>
+            </t>
+        </Dialog>
     </t>
 
     <t t-name="pos_garantias_piezas.WarrantyProductPopup">
-        <div class="popup" style="width: 760px; max-width: 94vw;">
-            <div class="modal-header"><h4 class="modal-title"><t t-esc="props.title"/></h4></div>
+        <Dialog title="props.title" size="'lg'">
             <main class="modal-body text-start">
                 <div class="input-group input-group-lg mb-3">
                     <input class="form-control" type="text" t-model="state.search"
@@ -154,9 +151,21 @@
                     </button>
                 </div>
             </main>
-            <footer class="footer modal-footer">
-                <button class="button cancel btn btn-lg btn-secondary" t-on-click="cancel"><t t-esc="props.cancelText"/></button>
-            </footer>
-        </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-secondary btn-lg" t-on-click="cancel"><t t-esc="props.cancelText"/></button>
+            </t>
+        </Dialog>
+    </t>
+
+    <t t-name="pos_garantias_piezas.ConfirmationPopup">
+        <Dialog title="props.title" size="'md'">
+            <div class="modal-body">
+                <p t-esc="props.body"/>
+            </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-primary btn-lg" t-on-click="confirm"><t t-esc="props.confirmText"/></button>
+                <button class="btn btn-secondary btn-lg" t-on-click="cancel"><t t-esc="props.cancelText"/></button>
+            </t>
+        </Dialog>
     </t>
 </templates>

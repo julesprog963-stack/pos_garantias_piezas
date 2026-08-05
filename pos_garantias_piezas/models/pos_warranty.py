@@ -154,23 +154,18 @@ class PosWarranty(models.Model):
         help="Fecha a partir de la cual el expediente puede eliminarse por retención.",
     )
 
-    _sql_constraints = [
-        (
-            "positive_warranty_quantity",
-            "CHECK(quantity > 0)",
-            "La cantidad cubierta debe ser mayor que cero.",
-        ),
-        (
-            "positive_warranty_duration",
-            "CHECK(warranty_duration_days > 0)",
-            "La duración de la garantía debe ser mayor que cero.",
-        ),
-        (
-            "unique_warranty_source_line",
-            "UNIQUE(pos_order_id, source_line_uuid)",
-            "Ya existe una garantía para esta línea del ticket POS.",
-        ),
-    ]
+    _positive_warranty_quantity = models.Constraint(
+        "CHECK(quantity > 0)",
+        "La cantidad cubierta debe ser mayor que cero.",
+    )
+    _positive_warranty_duration = models.Constraint(
+        "CHECK(warranty_duration_days > 0)",
+        "La duración de la garantía debe ser mayor que cero.",
+    )
+    _unique_warranty_source_line = models.Constraint(
+        "UNIQUE(pos_order_id, source_line_uuid)",
+        "Ya existe una garantía para esta línea del ticket POS.",
+    )
 
     @api.depends("claim_ids")
     def _compute_claim_count(self):

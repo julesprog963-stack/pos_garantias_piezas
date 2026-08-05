@@ -5,7 +5,7 @@
         <field name="model">product.template</field>
         <field name="inherit_id" ref="product.product_template_only_form_view"/>
         <field name="arch" type="xml">
-            <field name="detailed_type" position="after">
+            <field name="type" position="after">
                 <field name="warranty_enabled"/>
                 <field name="warranty_duration_days" invisible="not warranty_enabled"/>
             </field>

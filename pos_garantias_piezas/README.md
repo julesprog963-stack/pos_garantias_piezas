@@ -1,6 +1,6 @@
 # POS Part Warranties
 
-Free Odoo 17 module for registering product warranties from Point of Sale,
+Free Odoo 19 module for registering product warranties from Point of Sale,
 receiving warranty claims and documenting approved replacements.
 
 ## Features
@@ -16,7 +16,7 @@ receiving warranty claims and documenting approved replacements.
 
 ## Installation
 
-1. Copy the `pos_garantias_piezas` directory into an Odoo 17 addons path.
+1. Copy the `pos_garantias_piezas` directory into an Odoo 19 addons path.
 2. Restart Odoo and update the Apps list.
 3. Install **POS Part Warranties**.
 
@@ -45,7 +45,7 @@ it does not automatically quarantine, return or scrap the defective product.
 
 ## Compatibility and support
 
-- Odoo 17 only.
+- Odoo 19 only.
 - Intended for Odoo.sh and on-premise deployments.
 - Not compatible with Odoo Online because it contains Python and JavaScript.
 - Support is provided through the repository issue tracker.

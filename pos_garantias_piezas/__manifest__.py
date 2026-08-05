@@ -10,7 +10,7 @@ search and claim flow, and documents approved product replacements. A
 replacement POS order archives the original warranty and starts a new warranty
 period for the replacement product when warranty coverage is configured.
     """,
-    "version": "17.0.3.0.1",
+    "version": "19.0.1.0.0",
     "category": "Point of Sale",
     "author": "JDA SOLUTIONS",
     "maintainer": "JDA SOLUTIONS",

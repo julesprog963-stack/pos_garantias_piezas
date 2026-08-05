@@ -4,7 +4,7 @@
         <field name="name">pos.warranty.claim.tree</field>
         <field name="model">pos.warranty.claim</field>
         <field name="arch" type="xml">
-            <tree decoration-success="state in ('replaced', 'closed')" decoration-danger="state == 'rejected'">
+            <list decoration-success="state in ('replaced', 'closed')" decoration-danger="state == 'rejected'">
                 <field name="name"/>
                 <field name="warranty_id"/>
                 <field name="partner_id"/>
@@ -13,7 +13,7 @@
                 <field name="quantity"/>
                 <field name="resolution"/>
                 <field name="state"/>
-            </tree>
+            </list>
         </field>
     </record>
 
@@ -82,10 +82,10 @@
                 <filter name="approved" string="Aprobadas" domain="[('state', '=', 'approved')]"/>
                 <filter name="replaced" string="Reemplazadas" domain="[('state', '=', 'replaced')]"/>
                 <filter name="rejected" string="Rechazadas" domain="[('state', '=', 'rejected')]"/>
-                <group expand="0" string="Agrupar por">
-                    <filter name="group_state" string="Estado" context="{'group_by': 'state'}"/>
-                    <filter name="group_resolution" string="Resolución" context="{'group_by': 'resolution'}"/>
-                    <filter name="group_product" string="Pieza" context="{'group_by': 'product_id'}"/>
+                <group>
+                    <filter name="group_state" string="Estado" domain="[]" context="{'group_by': 'state'}"/>
+                    <filter name="group_resolution" string="Resolución" domain="[]" context="{'group_by': 'resolution'}"/>
+                    <filter name="group_product" string="Pieza" domain="[]" context="{'group_by': 'product_id'}"/>
                 </group>
             </search>
         </field>
@@ -94,7 +94,7 @@
     <record id="action_pos_warranty_claim" model="ir.actions.act_window">
         <field name="name">Reclamaciones de garantía</field>
         <field name="res_model">pos.warranty.claim</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
         <field name="search_view_id" ref="view_pos_warranty_claim_search"/>
         <field name="context">{}</field>
     </record>
