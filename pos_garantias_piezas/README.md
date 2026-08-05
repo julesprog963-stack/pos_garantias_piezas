@@ -16,7 +16,7 @@ receiving warranty claims and documenting approved replacements.
 
 ## Installation
 
-1. Copy the `pos_garantias_piezas` directory into an Odoo 17 addons path.
+1. Copy the `pos_garantias_piezas` directory into an Odoo 18 addons path.
 2. Restart Odoo and update the Apps list.
 3. Install **POS Part Warranties**.
 

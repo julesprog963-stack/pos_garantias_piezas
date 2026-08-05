@@ -4,7 +4,7 @@
         <field name="name">pos.warranty.tree</field>
         <field name="model">pos.warranty</field>
         <field name="arch" type="xml">
-            <tree decoration-success="coverage_status == 'active'" decoration-danger="coverage_status in ('expired', 'cancelled')" decoration-muted="coverage_status == 'exhausted'">
+            <list decoration-success="coverage_status == 'active'" decoration-danger="coverage_status in ('expired', 'cancelled')" decoration-muted="coverage_status == 'exhausted'">
                 <field name="name"/>
                 <field name="partner_id"/>
                 <field name="product_id"/>
@@ -14,7 +14,7 @@
                 <field name="quantity"/>
                 <field name="remaining_quantity"/>
                 <field name="coverage_status"/>
-            </tree>
+            </list>
         </field>
     </record>
 
@@ -57,14 +57,14 @@
                     <notebook>
                         <page string="Reclamaciones">
                             <field name="claim_ids" readonly="1">
-                                <tree>
+                                <list>
                                     <field name="name"/>
                                     <field name="claim_date"/>
                                     <field name="quantity"/>
                                     <field name="resolution"/>
                                     <field name="state"/>
                                     <field name="replacement_pos_order_id" optional="hide"/>
-                                </tree>
+                                </list>
                             </field>
                         </page>
                         <page string="Notas">

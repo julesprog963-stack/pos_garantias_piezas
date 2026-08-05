@@ -1,4 +1,4 @@
-# POS Part Warranties for Odoo 17
+# POS Part Warranties for Odoo 18
 
 Free Point of Sale warranty and claim management for Odoo 17.
 

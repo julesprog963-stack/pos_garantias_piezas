@@ -4,7 +4,7 @@
         <field name="name">pos.warranty.claim.tree</field>
         <field name="model">pos.warranty.claim</field>
         <field name="arch" type="xml">
-            <tree decoration-success="state in ('replaced', 'closed')" decoration-danger="state == 'rejected'">
+            <list decoration-success="state in ('replaced', 'closed')" decoration-danger="state == 'rejected'">
                 <field name="name"/>
                 <field name="warranty_id"/>
                 <field name="partner_id"/>
@@ -13,7 +13,7 @@
                 <field name="quantity"/>
                 <field name="resolution"/>
                 <field name="state"/>
-            </tree>
+            </list>
         </field>
     </record>
 

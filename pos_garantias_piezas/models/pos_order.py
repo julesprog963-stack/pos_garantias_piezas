@@ -49,13 +49,6 @@ class PosOrder(models.Model):
         except (TypeError, ValueError):
             return False
 
-    def _order_fields(self, ui_order):
-        values = super()._order_fields(ui_order)
-        payload = ui_order.get("pos_warranty_replacement_payload")
-        if payload:
-            values["pos_warranty_replacement_payload_json"] = json.dumps(payload, sort_keys=True)
-        return values
-
     def _apply_warranty_replacement_from_paid_order(self, payload):
         self.ensure_one()
         claim = self.env["pos.warranty.claim"].browse(payload.get("claim_id")).exists()
@@ -87,23 +80,25 @@ class PosOrder(models.Model):
         claim.write({"replacement_product_id": replacement_product.id, "replacement_pos_order_id": self.id})
         claim.action_mark_replaced()
 
-    def _export_for_ui(self, order):
-        result = super()._export_for_ui(order)
-        payload = self._loads_warranty_payload(order.pos_warranty_replacement_payload_json)
-        if payload:
-            result["pos_warranty_replacement_payload"] = payload
-        return result
-
     @api.model
-    def _process_order(self, order, draft, existing_order):
-        ui_order = order.get("data", {})
-        pos_order_id = super()._process_order(order, draft, existing_order)
+    def _process_order(self, order, existing_order):
+        draft = order.get("state") == "draft"
+        replacement_payload = self._loads_warranty_payload(
+            order.get("pos_warranty_replacement_payload")
+        )
+        order = dict(order)
+        order.pop("pos_warranty_replacement_payload", None)
+        if replacement_payload:
+            order["pos_warranty_replacement_payload_json"] = json.dumps(
+                replacement_payload,
+                sort_keys=True,
+            )
+
+        pos_order_id = super()._process_order(order, existing_order)
         if not draft:
             pos_order = self.browse(pos_order_id).exists()
             if pos_order:
-                replacement_payload = ui_order.get(
-                    "pos_warranty_replacement_payload"
-                ) or self._loads_warranty_payload(
+                replacement_payload = replacement_payload or self._loads_warranty_payload(
                     pos_order.pos_warranty_replacement_payload_json
                 )
                 if replacement_payload:
