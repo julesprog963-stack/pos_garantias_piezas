@@ -16,6 +16,14 @@ period for the replacement product when warranty coverage is configured.
     "maintainer": "JDA SOLUTIONS",
     "license": "LGPL-3",
     "depends": ["point_of_sale", "product", "mail"],
+    "images": [
+        "static/description/main_screenshot.png",
+        "static/description/backend-warranty-list.png",
+        "static/description/pos-warranty-search.png",
+        "static/description/pos-claim-approved.png",
+        "static/description/pos-replacement-search.png",
+        "static/description/pos-new-warranty.png",
+    ],
     "assets": {
         "point_of_sale._assets_pos": [
             "pos_garantias_piezas/static/src/js/pos_garantias.js",

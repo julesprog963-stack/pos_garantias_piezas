@@ -9,56 +9,57 @@ msgstr ""
 "POT-Creation-Date: 2026-08-04 18:20+0000\n"
 "PO-Revision-Date: 2026-08-04 18:20+0000\n"
 "Last-Translator: JDA SOLUTIONS \n"
+"Language: es_419\n"
 "Language-Team: Spanish (Latin America) \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: \n"
-"Plural-Forms: \n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_needaction
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción requerida"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty__state__active
 msgid "Activa"
-msgstr ""
+msgstr "Activa"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_search
 msgid "Activas"
-msgstr ""
+msgstr "Activas"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__active
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__activity_ids
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__activity_ids
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__activity_exception_decoration
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Decoración de excepción de actividad"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__activity_state
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "Estado de actividad"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__activity_type_icon
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icono del tipo de actividad"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -66,13 +67,13 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty__coverage_status__exhausted
 #, python-format
 msgid "Agotada"
-msgstr ""
+msgstr "Agotada"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_search
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_search
 msgid "Agrupar por"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -80,12 +81,12 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty_claim__state__approved
 #, python-format
 msgid "Aprobada"
-msgstr ""
+msgstr "Aprobada"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_search
 msgid "Aprobadas"
-msgstr ""
+msgstr "Aprobadas"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -94,27 +95,27 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_form
 #, python-format
 msgid "Aprobar"
-msgstr ""
+msgstr "Aprobar"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_attachment_count
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de adjuntos"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Buscando en el catálogo..."
-msgstr ""
+msgstr "Buscando en el catálogo..."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Buscando garantías..."
-msgstr ""
+msgstr "Buscando garantías..."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -122,21 +123,21 @@ msgstr ""
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Buscar"
-msgstr ""
+msgstr "Buscar"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Buscar pieza sustituta por nombre, código o código de barras"
-msgstr ""
+msgstr "Buscar pieza sustituta por nombre, código o código de barras"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Buscar por folio, ticket, cliente o pieza"
-msgstr ""
+msgstr "Buscar por folio, ticket, cliente o pieza"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -145,12 +146,12 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty__state__cancelled
 #, python-format
 msgid "Cancelada"
-msgstr ""
+msgstr "Cancelada"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_search
 msgid "Canceladas"
-msgstr ""
+msgstr "Canceladas"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -160,48 +161,48 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_form
 #, python-format
 msgid "Cancelar"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Cantidad"
-msgstr ""
+msgstr "Cantidad"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__quantity_claimed
 msgid "Cantidad comprometida"
-msgstr ""
+msgstr "Cantidad comprometida"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__quantity
 msgid "Cantidad cubierta"
-msgstr ""
+msgstr "Cantidad cubierta"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__remaining_quantity
 msgid "Cantidad disponible"
-msgstr ""
+msgstr "Cantidad disponible"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__quantity
 msgid "Cantidad reclamada"
-msgstr ""
+msgstr "Cantidad reclamada"
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "Capture la falla reportada."
-msgstr ""
+msgstr "Capture la falla reportada."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Capture la falla y una cantidad válida."
-msgstr ""
+msgstr "Capture la falla y una cantidad válida."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -209,7 +210,7 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty_claim__state__closed
 #, python-format
 msgid "Cerrada"
-msgstr ""
+msgstr "Cerrada"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -217,62 +218,62 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_form
 #, python-format
 msgid "Cerrar"
-msgstr ""
+msgstr "Cerrar"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__partner_id
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__partner_id
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_search
 msgid "Cliente"
-msgstr ""
+msgstr "Cliente"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__coverage_status
 msgid "Cobertura"
-msgstr ""
+msgstr "Cobertura"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__company_id
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__company_id
 msgid "Compañía"
-msgstr ""
+msgstr "Compañía"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__retention_until
 msgid "Conservar hasta"
-msgstr ""
+msgstr "Conservar hasta"
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty.py:0
 #, python-format
 msgid "Consumidor final"
-msgstr ""
+msgstr "Consumidor final"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_product_product__warranty_enabled
 #: model:ir.model.fields,help:pos_garantias_piezas.field_product_template__warranty_enabled
 msgid "Crea una garantía al validar una venta POS de este producto."
-msgstr ""
+msgstr "Crea una garantía al validar una venta POS de este producto."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__create_uid
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__create_date
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Creado el"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Dejar recibida"
-msgstr ""
+msgstr "Dejar recibida"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -281,59 +282,59 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_form
 #, python-format
 msgid "Diagnóstico"
-msgstr ""
+msgstr "Diagnóstico"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__display_name
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nombre mostrado"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Disponible"
-msgstr ""
+msgstr "Disponible"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_product_product__warranty_duration_days
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_product_template__warranty_duration_days
 msgid "Duración de garantía (días)"
-msgstr ""
+msgstr "Duración de garantía (días)"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__warranty_duration_days
 msgid "Días contratados"
-msgstr ""
+msgstr "Días contratados"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Ejemplo: La batería no retiene carga"
-msgstr ""
+msgstr "Ejemplo: La batería no retiene carga"
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty.py:0
 #, python-format
 msgid "El inicio de cobertura no puede ser anterior a la venta."
-msgstr ""
+msgstr "El inicio de cobertura no puede ser anterior a la venta."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_order.py:0
 #, python-format
 msgid "El ticket POS no contiene la pieza sustituta seleccionada."
-msgstr ""
+msgstr "El ticket POS no contiene la pieza sustituta seleccionada."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty.py:0
 #, python-format
 msgid "El vencimiento no puede ser anterior al inicio de cobertura."
-msgstr ""
+msgstr "El vencimiento no puede ser anterior al inicio de cobertura."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__state
@@ -341,7 +342,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_search
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_search
 msgid "Estado"
-msgstr ""
+msgstr "Estado"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -349,62 +350,62 @@ msgstr ""
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__issue_description
 #, python-format
 msgid "Falla reportada"
-msgstr ""
+msgstr "Falla reportada"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__retention_until
 msgid ""
 "Fecha a partir de la cual el expediente puede eliminarse por retención."
-msgstr ""
+msgstr "Fecha a partir de la cual el expediente puede eliminarse por retención."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__claim_date
 msgid "Fecha de reclamación"
-msgstr ""
+msgstr "Fecha de reclamación"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__replacement_date
 msgid "Fecha de reemplazo"
-msgstr ""
+msgstr "Fecha de reemplazo"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__sale_date
 msgid "Fecha de venta"
-msgstr ""
+msgstr "Fecha de venta"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__name
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__name
 msgid "Folio"
-msgstr ""
+msgstr "Folio"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_follower_ids
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_partner_ids
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (contactos)"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__activity_type_icon
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icono Font Awesome, p. ej., fa-tasks"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__warranty_id
 msgid "Garantía"
-msgstr ""
+msgstr "Garantía"
 
 #. module: pos_garantias_piezas
 #: model:ir.model,name:pos_garantias_piezas.model_pos_warranty
 msgid "Garantía de pieza vendida en POS"
-msgstr ""
+msgstr "Garantía de pieza vendida en POS"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -415,67 +416,67 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.pos_order_form_warranty
 #, python-format
 msgid "Garantías"
-msgstr ""
+msgstr "Garantías"
 
 #. module: pos_garantias_piezas
 #: model:ir.actions.act_window,name:pos_garantias_piezas.action_pos_warranty
 #: model:ir.ui.menu,name:pos_garantias_piezas.menu_pos_warranty
 msgid "Garantías de piezas"
-msgstr ""
+msgstr "Garantías de piezas"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Garantías en Punto de Venta"
-msgstr ""
+msgstr "Garantías en Punto de Venta"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_order__warranty_ids
 msgid "Garantías generadas"
-msgstr ""
+msgstr "Garantías generadas"
 
 #. module: pos_garantias_piezas
 #: model:ir.actions.server,name:pos_garantias_piezas.ir_cron_pos_warranty_cleanup_ir_actions_server
 msgid "Garantías: limpieza por retención"
-msgstr ""
+msgstr "Garantías: limpieza por retención"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__has_message
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "Tiene mensajes"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Historial"
-msgstr ""
+msgstr "Historial"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__id
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__activity_exception_icon
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "Icono"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__activity_exception_icon
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__activity_exception_icon
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icono para indicar una actividad con excepción."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__message_needaction
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Si se activa, los nuevos mensajes requieren su atención."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__message_has_error
@@ -483,47 +484,47 @@ msgstr ""
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__message_has_error
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Si se activa, algunos mensajes tienen un error de entrega."
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_form
 msgid "Importe original"
-msgstr ""
+msgstr "Importe original"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__sale_amount
 msgid "Importe vendido"
-msgstr ""
+msgstr "Importe vendido"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Inicie una orden nueva y vacía para entregar el reemplazo."
-msgstr ""
+msgstr "Inicie una orden nueva y vacía para entregar el reemplazo."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__start_date
 msgid "Inicio de cobertura"
-msgstr ""
+msgstr "Inicio de cobertura"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_is_follower
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "Es seguidor"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.constraint,message:pos_garantias_piezas.constraint_pos_warranty_positive_warranty_quantity
 msgid "La cantidad cubierta debe ser mayor que cero."
-msgstr ""
+msgstr "La cantidad cubierta debe ser mayor que cero."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty.py:0
 #, python-format
 msgid "La cantidad cubierta ya fue utilizada en otra reclamación."
-msgstr ""
+msgstr "La cantidad cubierta ya fue utilizada en otra reclamación."
 
 #. module: pos_garantias_piezas
 #. odoo-python
@@ -531,21 +532,21 @@ msgstr ""
 #: model:ir.model.constraint,message:pos_garantias_piezas.constraint_pos_warranty_claim_positive_claim_quantity
 #, python-format
 msgid "La cantidad reclamada debe ser mayor que cero."
-msgstr ""
+msgstr "La cantidad reclamada debe ser mayor que cero."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "La cantidad reclamada supera el saldo disponible de la garantía."
-msgstr ""
+msgstr "La cantidad reclamada supera el saldo disponible de la garantía."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "La cantidad reclamada supera la cantidad cubierta."
-msgstr ""
+msgstr "La cantidad reclamada supera la cantidad cubierta."
 
 #. module: pos_garantias_piezas
 #. odoo-python
@@ -553,35 +554,35 @@ msgstr ""
 #: model:ir.model.constraint,message:pos_garantias_piezas.constraint_pos_warranty_positive_warranty_duration
 #, python-format
 msgid "La duración de la garantía debe ser mayor que cero."
-msgstr ""
+msgstr "La duración de la garantía debe ser mayor que cero."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty.py:0
 #, python-format
 msgid "La garantía está cancelada."
-msgstr ""
+msgstr "La garantía está cancelada."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty.py:0
 #, python-format
 msgid "La garantía ya venció el %s."
-msgstr ""
+msgstr "La garantía ya venció el %s."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty.py:0
 #, python-format
 msgid "La línea original no coincide con el ticket o la pieza de la garantía."
-msgstr ""
+msgstr "La línea original no coincide con el ticket o la pieza de la garantía."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "La pieza seleccionada no está disponible en esta sesión POS."
-msgstr ""
+msgstr "La pieza seleccionada no está disponible en esta sesión POS."
 
 #. module: pos_garantias_piezas
 #. odoo-python
@@ -589,141 +590,141 @@ msgstr ""
 #, python-format
 msgid ""
 "La pieza sustituta debe tener una garantía configurada antes de entregarse."
-msgstr ""
+msgstr "La pieza sustituta debe tener una garantía configurada antes de entregarse."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_order.py:0
 #, python-format
 msgid "La pieza sustituta no está disponible para venta."
-msgstr ""
+msgstr "La pieza sustituta no está disponible para venta."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "La reclamación aún no puede cerrarse."
-msgstr ""
+msgstr "La reclamación aún no puede cerrarse."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_order.py:0
 #, python-format
 msgid "La reclamación debe estar aprobada antes de entregar el reemplazo."
-msgstr ""
+msgstr "La reclamación debe estar aprobada antes de entregar el reemplazo."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_order.py:0
 #, python-format
 msgid "La reclamación no tiene resolución de reemplazo."
-msgstr ""
+msgstr "La reclamación no tiene resolución de reemplazo."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "La resolución de esta reclamación no es un reemplazo."
-msgstr ""
+msgstr "La resolución de esta reclamación no es un reemplazo."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "La resolución seleccionada no es válida."
-msgstr ""
+msgstr "La resolución seleccionada no es válida."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__write_uid
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__write_date
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización el"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__pos_order_line_id
 msgid "Línea original"
-msgstr ""
+msgstr "Línea original"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_form
 msgid "Marcar reemplazada"
-msgstr ""
+msgstr "Marcar reemplazada"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_has_error
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Error de entrega del mensaje"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_ids
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "Mensajes"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__currency_id
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__currency_id
 msgid "Moneda"
-msgstr ""
+msgstr "Moneda"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__my_activity_date_deadline
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__my_activity_date_deadline
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Fecha límite de mi actividad"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__activity_date_deadline
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__activity_date_deadline
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Fecha límite de la siguiente actividad"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__activity_summary
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__activity_summary
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumen de la siguiente actividad"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__activity_type_id
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__activity_type_id
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo de la siguiente actividad"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "No hay piezas coincidentes."
-msgstr ""
+msgstr "No hay piezas coincidentes."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "No se encontraron garantías."
-msgstr ""
+msgstr "No se encontraron garantías."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "No se encontró la garantía seleccionada."
-msgstr ""
+msgstr "No se encontró la garantía seleccionada."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_order.py:0
 #, python-format
 msgid "No se encontró la reclamación o la pieza sustituta."
-msgstr ""
+msgstr "No se encontró la reclamación o la pieza sustituta."
 
 #. module: pos_garantias_piezas
 #. odoo-python
@@ -731,7 +732,7 @@ msgstr ""
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "No se encontró la reclamación seleccionada."
-msgstr ""
+msgstr "No se encontró la reclamación seleccionada."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -739,7 +740,7 @@ msgstr ""
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "No se pudo completar la operación."
-msgstr ""
+msgstr "No se pudo completar la operación."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -747,18 +748,18 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty_claim__resolution__credit
 #, python-format
 msgid "Nota de crédito / devolución"
-msgstr ""
+msgstr "Nota de crédito / devolución"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__note
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_form
 msgid "Notas"
-msgstr ""
+msgstr "Notas"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__resolution_note
 msgid "Notas de resolución"
-msgstr ""
+msgstr "Notas de resolución"
 
 #. module: pos_garantias_piezas
 #. odoo-python
@@ -766,60 +767,60 @@ msgstr ""
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "Nueva"
-msgstr ""
+msgstr "Nueva"
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty.py:0
 #, python-format
 msgid "Nueva reclamación"
-msgstr ""
+msgstr "Nueva reclamación"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_needaction_counter
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de acciones"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_has_error_counter
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de errores"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__message_needaction_counter
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensajes que requieren acción"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__message_has_error_counter
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensajes con error de entrega"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_product_product__warranty_duration_days
 #: model:ir.model.fields,help:pos_garantias_piezas.field_product_template__warranty_duration_days
 msgid "Número de días de cobertura contados desde la fecha de venta."
-msgstr ""
+msgstr "Número de días de cobertura contados desde la fecha de venta."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__claim_count
 msgid "Número de reclamaciones"
-msgstr ""
+msgstr "Número de reclamaciones"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_product_product__warranty_enabled
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_product_template__warranty_enabled
 msgid "Ofrece garantía"
-msgstr ""
+msgstr "Ofrece garantía"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_order__pos_warranty_replacement_payload_json
 msgid "Payload de reemplazo de garantía POS"
-msgstr ""
+msgstr "Payload de reemplazo de garantía POS"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__product_id
@@ -827,36 +828,36 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_search
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_search
 msgid "Pieza"
-msgstr ""
+msgstr "Pieza"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Pieza agregada sin cargo. Valide la orden para registrar el reemplazo."
-msgstr ""
+msgstr "Pieza agregada sin cargo. Valide la orden para registrar el reemplazo."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__replacement_product_id
 msgid "Pieza sustituta"
-msgstr ""
+msgstr "Pieza sustituta"
 
 #. module: pos_garantias_piezas
 #: model:ir.model,name:pos_garantias_piezas.model_pos_order
 msgid "Point of Sale Orders"
-msgstr "Órdenes del punto de venta"
+msgstr "Órdenes de Punto de Venta"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__sale_unit_price
 msgid "Precio unitario"
-msgstr ""
+msgstr "Precio unitario"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Preparar reemplazo"
-msgstr ""
+msgstr "Preparar reemplazo"
 
 #. module: pos_garantias_piezas
 #: model:ir.model,name:pos_garantias_piezas.model_product_template
@@ -867,7 +868,7 @@ msgstr "Producto"
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__rating_ids
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__rating_ids
 msgid "Ratings"
-msgstr ""
+msgstr "Calificaciones"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -876,12 +877,12 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty_claim__state__rejected
 #, python-format
 msgid "Rechazada"
-msgstr ""
+msgstr "Rechazada"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_search
 msgid "Rechazadas"
-msgstr ""
+msgstr "Rechazadas"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -890,14 +891,14 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_form
 #, python-format
 msgid "Rechazar"
-msgstr ""
+msgstr "Rechazar"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Rechazar reclamación"
-msgstr ""
+msgstr "Rechazar reclamación"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -905,64 +906,64 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty_claim__state__received
 #, python-format
 msgid "Recibida"
-msgstr ""
+msgstr "Recibida"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_search
 msgid "Recibidas"
-msgstr ""
+msgstr "Recibidas"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__claim_ids
 #: model:ir.ui.menu,name:pos_garantias_piezas.menu_pos_warranty_claim
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_form
 msgid "Reclamaciones"
-msgstr ""
+msgstr "Reclamaciones"
 
 #. module: pos_garantias_piezas
 #: model:ir.actions.act_window,name:pos_garantias_piezas.action_pos_warranty_claim
 msgid "Reclamaciones de garantía"
-msgstr ""
+msgstr "Reclamaciones de garantía"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Reclamación"
-msgstr ""
+msgstr "Reclamación"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Reclamación aprobada."
-msgstr ""
+msgstr "Reclamación aprobada."
 
 #. module: pos_garantias_piezas
 #: model:ir.model,name:pos_garantias_piezas.model_pos_warranty_claim
 msgid "Reclamación de garantía POS"
-msgstr ""
+msgstr "Reclamación de garantía POS"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Reclamación rechazada."
-msgstr ""
+msgstr "Reclamación rechazada."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Reclamación recibida"
-msgstr ""
+msgstr "Reclamación recibida"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Reclamación registrada."
-msgstr ""
+msgstr "Reclamación registrada."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -973,13 +974,13 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty_claim__state__replaced
 #, python-format
 msgid "Reemplazada"
-msgstr ""
+msgstr "Reemplazada"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_search
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_search
 msgid "Reemplazadas"
-msgstr ""
+msgstr "Reemplazadas"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -987,14 +988,14 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty_claim__resolution__replacement
 #, python-format
 msgid "Reemplazo"
-msgstr ""
+msgstr "Reemplazo"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Registrar"
-msgstr ""
+msgstr "Registrar"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -1003,14 +1004,14 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_form
 #, python-format
 msgid "Registrar reclamación"
-msgstr ""
+msgstr "Registrar reclamación"
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "Registre primero el ticket del reemplazo."
-msgstr ""
+msgstr "Registre primero el ticket del reemplazo."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -1018,7 +1019,7 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty_claim__resolution__repair
 #, python-format
 msgid "Reparación / servicio"
-msgstr ""
+msgstr "Reparación / servicio"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -1027,66 +1028,66 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_claim_search
 #, python-format
 msgid "Resolución"
-msgstr ""
+msgstr "Resolución"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__resolution
 msgid "Resolución prevista"
-msgstr ""
+msgstr "Resolución prevista"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__activity_user_id
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__activity_user_id
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Resultado de la revisión"
-msgstr ""
+msgstr "Resultado de la revisión"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__message_has_sms_error
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__message_has_sms_error
 msgid "SMS Delivery error"
-msgstr ""
+msgstr "Error de entrega de SMS"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "Seleccionar pieza sustituta"
-msgstr ""
+msgstr "Seleccionar pieza sustituta"
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "Seleccione el ticket POS del reemplazo."
-msgstr ""
+msgstr "Seleccione el ticket POS del reemplazo."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "Seleccione la pieza sustituta."
-msgstr ""
+msgstr "Seleccione la pieza sustituta."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "Solo se puede reemplazar una reclamación aprobada."
-msgstr ""
+msgstr "Solo se puede reemplazar una reclamación aprobada."
 
 #. module: pos_garantias_piezas
 #. odoo-python
 #: code:addons/pos_garantias_piezas/models/pos_warranty_claim.py:0
 #, python-format
 msgid "Solo se pueden aprobar reclamaciones recibidas."
-msgstr ""
+msgstr "Solo se pueden aprobar reclamaciones recibidas."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__activity_state
@@ -1096,17 +1097,17 @@ msgid ""
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
-msgstr ""
+msgstr "Estado basado en actividades\nAtrasada: la fecha límite ya pasó\nHoy: la fecha de la actividad es hoy\nPlanificada: actividad futura."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__replacement_pos_order_id
 msgid "Ticket POS usado para documentar la entrega de la pieza sustituta."
-msgstr ""
+msgstr "Ticket POS usado para documentar la entrega de la pieza sustituta."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__replacement_pos_order_id
 msgid "Ticket de reemplazo"
-msgstr ""
+msgstr "Ticket de reemplazo"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -1115,30 +1116,30 @@ msgstr ""
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__pos_order_id
 #, python-format
 msgid "Ticket original"
-msgstr ""
+msgstr "Ticket original"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__activity_exception_decoration
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__activity_exception_decoration
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividad de excepción registrada."
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__source_line_uuid
 msgid "UUID de línea POS"
-msgstr ""
+msgstr "UUID de línea POS"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Vence"
-msgstr ""
+msgstr "Vence"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__expiration_date
 msgid "Vence el"
-msgstr ""
+msgstr "Vence el"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -1146,19 +1147,19 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty__coverage_status__expired
 #, python-format
 msgid "Vencida"
-msgstr ""
+msgstr "Vencida"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_search
 msgid "Vencidas"
-msgstr ""
+msgstr "Vencidas"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "Venta"
-msgstr ""
+msgstr "Venta"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
@@ -1166,47 +1167,47 @@ msgstr ""
 #: model:ir.model.fields.selection,name:pos_garantias_piezas.selection__pos_warranty__coverage_status__active
 #, python-format
 msgid "Vigente"
-msgstr ""
+msgstr "Vigente"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty__website_message_ids
 #: model:ir.model.fields,field_description:pos_garantias_piezas.field_pos_warranty_claim__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensajes del sitio web"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty__website_message_ids
 #: model:ir.model.fields,help:pos_garantias_piezas.field_pos_warranty_claim__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación del sitio web"
 
 #. module: pos_garantias_piezas
 #: model:ir.model.constraint,message:pos_garantias_piezas.constraint_pos_warranty_unique_warranty_source_line
 msgid "Ya existe una garantía para esta línea del ticket POS."
-msgstr ""
+msgstr "Ya existe una garantía para esta línea del ticket POS."
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/xml/pos_garantias.xml:0
 #, python-format
 msgid "pieza(s)"
-msgstr ""
+msgstr "pieza(s)"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "¿Confirma que la garantía no procede?"
-msgstr ""
+msgstr "¿Confirma que la garantía no procede?"
 
 #. module: pos_garantias_piezas
 #. odoo-javascript
 #: code:addons/pos_garantias_piezas/static/src/js/pos_garantias.js:0
 #, python-format
 msgid "¿Desea aprobarla ahora para continuar con el reemplazo?"
-msgstr ""
+msgstr "¿Desea aprobarla ahora para continuar con el reemplazo?"
 
 #. module: pos_garantias_piezas
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_form
 msgid "¿Desea cancelar esta garantía?"
-msgstr ""
+msgstr "¿Desea cancelar esta garantía?"
