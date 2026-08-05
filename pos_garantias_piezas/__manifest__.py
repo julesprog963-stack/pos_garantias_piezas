@@ -1,6 +1,6 @@
 {
-    "name": "POS Garantías de Piezas",
-    "summary": "Administra garantías y reclamaciones de piezas vendidas en POS.",
+    "name": "POS Part Warranties",
+    "summary": "Manage product warranties and claims directly from Odoo Point of Sale.",
     "description": """
 POS Part Warranties
 ===================
@@ -10,7 +10,7 @@ search and claim flow, and documents approved product replacements. A
 replacement POS order archives the original warranty and starts a new warranty
 period for the replacement product when warranty coverage is configured.
     """,
-    "version": "17.0.3.0.0",
+    "version": "17.0.3.0.1",
     "category": "Point of Sale",
     "author": "JDA SOLUTIONS",
     "maintainer": "JDA SOLUTIONS",
@@ -19,6 +19,7 @@ period for the replacement product when warranty coverage is configured.
     "images": [
         "static/description/main_screenshot.png",
         "static/description/backend-warranty-list.png",
+        "static/description/product-warranty-config.png",
         "static/description/pos-warranty-search.png",
         "static/description/pos-claim-approved.png",
         "static/description/pos-replacement-search.png",

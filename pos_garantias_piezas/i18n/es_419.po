@@ -1211,3 +1211,11 @@ msgstr "¿Desea aprobarla ahora para continuar con el reemplazo?"
 #: model_terms:ir.ui.view,arch_db:pos_garantias_piezas.view_pos_warranty_form
 msgid "¿Desea cancelar esta garantía?"
 msgstr "¿Desea cancelar esta garantía?"
+
+#. module: pos_garantias_piezas
+msgid "POS Part Warranties"
+msgstr "POS Garantías de Piezas"
+
+#. module: pos_garantias_piezas
+msgid "Manage product warranties and claims directly from Odoo Point of Sale."
+msgstr "Administra garantías y reclamaciones de productos directamente desde el Punto de Venta de Odoo."
